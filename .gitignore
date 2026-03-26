@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.sync-state.json
+config.yaml
+sync.log
+sync.log.old
+*.log
